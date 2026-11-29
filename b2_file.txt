@@ -1,2 +1,4 @@
 Initial content in b2_file.txt
 Second line added on b3
+Unstaged/staged test edit 1 on b3
+unstaged/staged test edit 1 on b3
