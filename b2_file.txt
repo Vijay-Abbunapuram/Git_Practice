@@ -1,1 +1,2 @@
 Initial content in b2_file.txt
+Second line added on b3
